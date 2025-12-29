@@ -1,0 +1,506 @@
+digraph mythology {
+overlap="false"; 
+ranksep="1.0 equally"; 
+Gaea; 
+Tartarus; 
+Erebus; // [label="Darkness"];
+Nyx;  // [label="Night"];
+enfantsDN [label=""]; 
+Erebus->enfantsDN; 
+Nyx->enfantsDN; 
+
+
+enfantsDN-> Aether; 
+enfantsDN-> Hemera; 
+enfantsGaea[label = "" ]; 
+ 
+Gaea->enfantsGaea;
+Uranus; 
+Pontos; 
+Mountains;  
+enfantsGaea->Uranus; 
+enfantsGaea->Pontos; 
+enfantsGaea->Mountains; 
+enfantsUranusGaea[label=""];
+Titans [label= "Titans" shape=rectangle]; 
+
+
+Titans-> Coeus; 
+Titans-> Crius; 
+Titans-> Hyperion; 
+Titans->Iapetus; 
+Titans-> Cronus;
+Titans-> Oceanus; 
+Titans-> Tethys;  
+Titans->Theia; 
+Titans-> Rhea; 
+Titans->Themis; 
+Titans-> Mnemosyne; 
+Titans-> Phoebe; 
+
+subgraph cluster_1 {
+		style=filled;
+		color="#FFC0CB";
+		node [style=filled];
+               
+		Tethys;  
+		Theia; 
+		Rhea; 
+		Themis; 
+		Mnemosyne; 
+		Phoebe; 
+		label = "Female Titans";
+	}
+
+subgraph cluster_2 {
+		style=filled;
+		color=lightblue;
+		node [style=filled];
+                Coeus; 
+		Crius; 
+		Hyperion; 
+		Iapetus; 
+		Cronus;
+		Oceanus; 
+		label = "Male Titans";
+	}
+
+subgraph cluster_3 {
+		style=filled;
+		color="#CBC0FF";
+               	Cyclopes-> Brontes; 
+		Cyclopes-> Steropes; 
+		Cyclopes-> Arges; 
+		node [style=filled];
+                
+	}
+
+subgraph cluster_4 {
+		style=filled;
+		color="#CBA0BB";
+Hecatoncheires [shape=rectangle];  
+		Hecatoncheires->Cottus; 
+		Hecatoncheires->Aegaeon; 
+		Hecatoncheires->Gyges; 
+               	
+		node [style=filled];
+                
+	}
+Oceanids[label= "Oceanids nymphs" shape=rectangle]; 
+RiversGod[label="River Gods" shape=rectangle];
+RiversGod->Acheloos; 
+subgraph cluster_20 {
+		style=filled;
+		color="#CBA0BB";
+		RiversGod; 
+		Acheloos; 
+		node [style=filled];
+                
+	}
+
+enfantsOceanusTethys [label="" ]; 
+enfantsCoeusPhoebe [label="" ]; 
+enfantsCriusEurybia  [label=""]; 
+enfantsHyperionTheia  [label=""]; 
+Oceanus->enfantsOceanusTethys; 
+Tethys-> enfantsOceanusTethys; 
+enfantsOceanusTethys-> RiversGod; 
+enfantsOceanusTethys->Oceanids; 
+Coeus->enfantsCoeusPhoebe ;
+Phoebe -> enfantsCoeusPhoebe ; 
+Crius->enfantsCriusEurybia;
+Eurybia-> enfantsCriusEurybia; 
+enfantsCoeusPhoebe ->Leto; 
+enfantsCoeusPhoebe -> Asteria; 
+enfantsCriusEurybia ->Astraeus; 
+enfantsCriusEurybia->Pallas; 
+enfantsCriusEurybia->Perses; 
+Cyclopes [shape=rectangle]; 
+
+Uranus->enfantsUranusGaea; 
+Gaea->enfantsUranusGaea; 
+enfantsUranusGaea->Titans; 
+enfantsUranusGaea->Cyclopes; 
+enfantsUranusGaea->Hecatoncheires; 
+enfantsHyperionTheia ->Helios; 
+enfantsHyperionTheia ->Selene; 
+enfantsHyperionTheia -> Eos; 
+Hyperion->enfantsHyperionTheia;
+Theia-> enfantsHyperionTheia; 
+
+Clymene; 
+Oceanids->Clymene; 
+enfantsClymeneIapetus[label=""]; 
+Iapetus->enfantsClymeneIapetus; 
+Clymene->enfantsClymeneIapetus; 
+enfantsClymeneIapetus->Prometheus; 
+enfantsClymeneIapetus->Epimetheus; 
+enfantsClymeneIapetus->Atlas; 
+enfantsClymeneIapetus->Menoelius;
+
+enfantsAstraeusEos[label=""]; 
+Stars[label="Stars" shape=rectangle]; 
+OtherStars[label="Other stars" shape=rectangle]; 
+enfantsAstraeusEos->Stars; 
+Stars->Eosphoros; 
+Stars->Hesperus; 
+Stars->Astraea; 
+Stars->OtherStars; 
+Anemoi[shape=rectangle]; 
+enfantsAstraeusEos->Anemoi; 
+Astraeus->enfantsAstraeusEos; 
+Eos->enfantsAstraeusEos; 
+Anemoi->Boreas; 
+Anemoi->Zephyrus; 
+Anemoi->Kaikias; 
+Anemoi->Apeliotes; 
+Anemoi->Skiron; 
+Anemoi->Lips; 
+Anemoi->Notus; 
+Anemoi->Eurus; 
+
+subgraph cluster_12 {
+		style=filled;
+		color="#FBF0FF";
+		node [style=filled];
+		Stars; 
+		OtherStars;
+		Eosphoros; 
+		Hesperus; 
+		Astraea; 
+		subgraph cluster_13 {
+		style=filled;
+		color="#A0F0FF";
+		node [style=filled];
+		Anemoi; 
+		Kaikias; 
+		Apeliotes; 
+		Skiron; 
+		Lips; 
+		Boreas; 
+		Zephyrus; 
+		Notus; 
+		Eurus; 
+		}
+	}
+
+
+
+subgraph cluster_0 {
+		style=filled;
+		color=lightgrey;
+		node [style=filled];
+		enfantsCronusRhea[label=""]; 
+enfantsCronusRhea->Zeus; 
+enfantsCronusRhea->Heslia; 
+enfantsCronusRhea->Demeter; 
+enfantsCronusRhea->Hades; 
+enfantsCronusRhea->Poseidon; 
+
+		label = "Olympian Gods";
+	}
+Rhea->enfantsCronusRhea; 
+Cronus->enfantsCronusRhea; 
+
+
+
+
+enfantsZeusThemis[label=""]; 
+Zeus->enfantsZeusThemis;
+Themis->enfantsZeusThemis; 
+Horae[label="Horae" shape=rectangle]; 
+Moirai[label="Moirai" shape=rectangle]; 
+enfantsZeusThemis->Horae; 
+enfantsZeusThemis->Moirai; 
+Horae->Thallo; 
+Horae->Auxo; 
+Horae->Carpo; 
+Moirai->Clotho; 
+Moirai->Lachesis; 
+Moirai->Atropos; 
+subgraph cluster_6 {
+		style=filled;
+		color=lightgrey;
+		node [style=filled];
+		Moirai; 
+		Clotho; 
+		Lachesis; 
+		Atropos; 
+	}
+subgraph cluster_5 {
+		style=filled;
+		color=lightgrey;
+		node [style=filled];
+		Thallo; 
+		Auxo; 
+		Carpo; 
+		Horae; 
+	}
+
+enfantsZeusMnemosyne[label=""];
+Zeus->enfantsZeusMnemosyne;
+Mnemosyne->enfantsZeusMnemosyne; 
+Muses[label="Muses" shape=rectangle]; 
+enfantsZeusMnemosyne->Muses; 
+
+subgraph cluster_7 {
+		style=filled;
+		color="#00FF0F";
+		node [style=filled];
+		Muses; 
+		Calliope; 
+		Clio; 
+		Polyhymnia; 
+		Euterpe; 
+		Terspicore; 
+		Erato; 
+		Melpomene; 
+		Thalia; 
+		Urania; 
+
+	}
+
+Muses->Calliope; 
+Muses->Clio; 
+Muses->Polyhymnia; 
+Muses->Euterpe; 
+Muses->Terspicore; 
+Muses->Erato; 
+Muses->Melpomene; 
+Muses->Thalia; 
+Muses->Urania; 
+
+enfantsPontosGaea[label=""];
+Pontos->enfantsPontosGaea;
+Gaea->enfantsPontosGaea; 
+enfantsPontosGaea->Nereus; 
+enfantsPontosGaea->Thaumas; 
+enfantsPontosGaea->Phorcys; 
+enfantsPontosGaea->Ceto; 
+enfantsPontosGaea->Eurybia; 
+
+Oceanids->Doris; 
+enfantsNereusDoris[label=""];
+Nereus->enfantsNereusDoris; 
+Doris->enfantsNereusDoris; 
+enfantsNereusDoris->Nerites; 
+enfantsNereusDoris->Nereids; 
+Nereids[label= "Nereids" shape=rectangle]; 
+Nereids->Thetis; 
+Nereids->Amphitrite; 
+Nereids->Galatea; 
+Pronoia; 
+subgraph cluster_9 {
+		style=filled;
+		color="#FFCFCF";
+		node [style=filled];
+		Oceanids; 
+		Doris; 
+                Clymene; 
+		Pronoia; 
+	}
+
+subgraph cluster_8 {
+		style=filled;
+		color="#ABCFCF";
+		node [style=filled];
+		Nereids; 
+		Thetis; 
+		Amphitrite; 
+		Galatea; 
+	}
+
+enfantsCetoPhorcys[label=""];
+Graeae[shape=rectangle]; 
+Gorgons[shape=rectangle]; 
+Ceto->enfantsCetoPhorcys; 
+Phorcys->enfantsCetoPhorcys; 
+enfantsCetoPhorcys->Graeae; 
+enfantsCetoPhorcys->Gorgons; 
+enfantsCetoPhorcys->Echidna; 
+enfantsCetoPhorcys->Ladon; 
+Graeae->Deino; 
+Graeae->Pemphredo; 
+Graeae->Enyo; 
+subgraph cluster_10 {
+		style=filled;
+		color="#ABCFC0";
+		node [style=filled];
+		Graeae;  
+		Deino; 
+		Pemphredo; 
+		Enyo; 
+	}
+Gorgons->Stheno; 
+Gorgons->Euryale; 
+Gorgons->Medusa; 
+subgraph cluster_11 {
+		style=filled;
+		color="#FBCFF0";
+		node [style=filled];
+		Gorgons;  
+		Stheno; 
+		Euryale; 
+		Medusa; 
+	}
+
+enfantsGaeaTartarus[label=""];
+Gaea->enfantsGaeaTartarus; 
+Tartarus->enfantsGaeaTartarus; 
+enfantsGaeaTartarus->Typhon; 
+
+enfantsEchidnaTyphon[label=""];
+LaernanHydra[label="Laernan Hydra"]; 
+Echidna->enfantsEchidnaTyphon; 
+Typhon->enfantsEchidnaTyphon; 
+enfantsEchidnaTyphon->Orthrus; 
+enfantsEchidnaTyphon->Cerberus; 
+enfantsEchidnaTyphon->LaernanHydra; 
+enfantsEchidnaTyphon->Sphynx; 
+
+
+
+enfantsBoreasOrithyia[label=""]; 
+Boreas->enfantsBoreasOrithyia; 
+Orithyia->enfantsBoreasOrithyia; 
+enfantsBoreasOrithyia->Zethes; 
+enfantsBoreasOrithyia->Calais; 
+enfantsBoreasOrithyia->Chione; 
+enfantsBoreasOrithyia->Cleopatra; 
+Jason; 
+subgraph cluster_14 {
+		label="Argonauts"; 
+		style=filled;
+		color="#FBEEF0";
+		
+		Zethes; 
+		Calais; 
+		Jason; 
+}
+enfantsAtlasPleione[label=""]; 
+Atlas->enfantsAtlasPleione; 
+Pleione->enfantsAtlasPleione; 
+Pleiades[shape=rectangle]; 
+enfantsAtlasPleione->Pleiades; 
+enfantsAtlasPleione->Calypso; 
+Pleiades->Maia; 
+Pleiades->Electra; 
+Pleiades->Taygete; 
+Pleiades->Alcyone; 
+Pleiades->Celaeno; 
+Pleiades->Sterope; 
+Pleiades->Merope; 
+subgraph cluster_15 {
+		
+		style=filled;
+		color="#FBEEF0";
+		Pleiades; 
+		Maia; 
+		Electra; 
+		Taygete; 
+		Alcyone; 
+		Celaeno; 
+		Sterope; 
+		Merope; 
+}
+
+Oceanids->Pronoia; 
+enfantsPrometheusPronoia[label=""]; 
+Pronoia->enfantsPrometheusPronoia; 
+Prometheus->enfantsPrometheusPronoia; 
+enfantsPrometheusPronoia->Deucalion; 
+enfantsDeucalionPyrrha[label=""]; 
+Deucalion->enfantsDeucalionPyrrha; 
+Pyrrha->enfantsDeucalionPyrrha; 
+enfantsDeucalionPyrrha->Hellen; 
+enfantsDeucalionPyrrha->Amphictyon; 
+enfantsDeucalionPyrrha->Pandore2;
+enfantsDeucalionPyrrha->Thyia;
+Hephaistos->Pandore; 
+Athena->Pandore; 
+Aphrodite->Pandore; 
+Apollon->Pandore; 
+Hermes->Pandore; 
+Héra->Pandore; 
+enfantsEpimetheusPandore[label=""]; 
+Epimetheus->enfantsEpimetheusPandore; 
+Pandore->enfantsEpimetheusPandore; 
+enfantsEpimetheusPandore->Pyrrha; 
+
+
+enfantsLetoZeus[label=""]; 
+Zeus->enfantsLetoZeus; 
+Leto->enfantsLetoZeus; 
+enfantsLetoZeus->Apollo; 
+enfantsLetoZeus->Artemis; 
+
+Apollo->Apis; 
+enfantApolloCyrene[label=""]; 
+Apollo->enfantApolloCyrene; 
+Cyrene->enfantApolloCyrene; 
+enfantApolloCyrene->Aristee; 
+
+enfantApolloCoronis[label=""]; 
+Apollo->enfantApolloCoronis; 
+Coronis->enfantApolloCoronis; 
+enfantApolloCoronis->Asclepios; 
+
+enfantsApolloCalliope[label=""]; 
+Apollo->enfantsApolloCalliope; 
+Calliope->enfantsApolloCalliope; 
+enfantsApolloCalliope->Ialemos; 
+enfantsApolloCalliope->Hymen; 
+Sirens[shape=rectangle]; 
+enfantsAchellosCalliope[label=""]; 
+Acheloos->enfantsAchellosCalliope; 
+Calliope->enfantsAchellosCalliope; 
+enfantsAchellosCalliope->Sirens; 
+
+enfantsOeagreCalliope[label=""]; 
+Oeagre->enfantsOeagreCalliope; 
+Calliope->enfantsOeagreCalliope; 
+enfantsOeagreCalliope->Orphee; 
+enfantsOeagreCalliope->Linos; 
+
+
+enfantCreuseApollo[label=""]; 
+Apollo->enfantCreuseApollo; 
+Creus->enfantCreuseApollo; 
+enfantCreuseApollo->Ion; 
+
+enfantsZeusEurope[label=""]; 
+Zeus->enfantsZeusEurope; 
+Europe->enfantsZeusEurope; 
+enfantsZeusEurope->Minos; 
+enfantsZeusEurope->Rhadamanthe; 
+enfantsZeusEurope->Sarpedon; 
+
+enfantsEuropeAsteron[label=""]; 
+Europe->enfantsEuropeAsteron; 
+Asteron->enfantsEuropeAsteron; 
+enfantsEuropeAsteron->Cretee;
+
+enfantMinosPasiphae[label=""]; 
+Minos-> enfantMinosPasiphae; 
+Pasiphae->enfantMinosPasiphae; 
+enfantMinosPasiphae->Ariane; 
+enfantMinosPasiphae->Phedre; 
+enfantMinosPasiphae->Deucalion2; 
+enfantMinosPasiphae->Androgee; 
+enfantMinosPasiphae->Glaucos;
+enfantMinosPasiphae->Catree; 
+enfantMinosPasiphae->Acacallis; 
+enfantMinosPasiphae->Xenodice; 
+
+enfantsZeusAlcmene[label=""]; 
+Zeus->enfantsZeusAlcmene; 
+Alcmene->enfantsZeusAlcmene; 
+enfantsZeusAlcmene->Herakles; 
+
+enfantsAmphitryonAlcmene[label=""]; 
+Amphitryon->enfantsAmphitryonAlcmene; 
+Alcmene->enfantsAmphitryonAlcmene; 
+enfantsAmphitryonAlcmene-> Iphicles; 
+
+
+}
