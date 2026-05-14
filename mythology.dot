@@ -206,6 +206,19 @@ Cronus->enfantsCronusRhea;
 
 
 
+
+subgraph cluster_6 {
+		//style=filled;
+		color="#A0A0FF";
+                style="rounded"; 
+                penwidth="5";
+		node [style=filled];
+		Moirai[label="Moirai",fillcolor="#FA0FD8", style=filled]; 
+		Clotho[label="Clotho",fillcolor="#FA0FD8", style=filled]; 
+		Lachesis[label="Lachesis",fillcolor="#FA0FD8", style=filled]; 
+		Atropos[label="Atropos",fillcolor="#FA0FD8", style=filled]; 
+	}
+
 enfantsZeusThemis[label=""]; 
 Zeus->enfantsZeusThemis;
 Themis->enfantsZeusThemis; 
@@ -219,49 +232,23 @@ Horae->Carpo;
 Moirai->Clotho; 
 Moirai->Lachesis; 
 Moirai->Atropos; 
-subgraph cluster_6 {
-		//style=filled;
-		color=lightgrey;
-		node [style=filled];
-		Moirai; 
-		Clotho; 
-		Lachesis; 
-		Atropos; 
-	}
 subgraph cluster_5 {
 		//style=filled;
 		color=lightgrey;
 		node [style=filled];
-		Thallo; 
-		Auxo; 
-		Carpo; 
-		Horae; 
+                style="rounded"; 
+                penwidth="5";
+		Thallo[label="Thallo",fillcolor="#00BFD8", style=filled]; 
+		Auxo[label="Auxo",fillcolor="#00BFD8", style=filled]; 
+		Carpo[label="Carpo",fillcolor="#00BFD8", style=filled]; 
+		Horae[label="Horae",fillcolor="#00BFD8", style=filled]; 
 	}
 
 enfantsZeusMnemosyne[label=""];
 Zeus->enfantsZeusMnemosyne;
 Mnemosyne->enfantsZeusMnemosyne; 
-Muses[label="Muses" shape=rectangle]; 
+//Muses[label="Muses" shape=rectangle]; 
 enfantsZeusMnemosyne->Muses; 
-
-subgraph cluster_7 {
-		//style=filled;
-		color="#DBBFD8";
-		//node [style=filled];
-                penwidth="5";
-		Muses[label="Muses",fillcolor="#DBBFD8", style=filled]; 
-		Calliope [label="Calliope",fillcolor="#DBBFD8", style=filled]; 
-		Clio [label="Clio",fillcolor="#DBBFD8", style=filled]; 
-		Polyhymnia[label="Polyhymnia",fillcolor="#DBBFD8", style=filled]; 
-		Euterpe [label="Euterpe",fillcolor="#DBBFD8", style=filled]; 
-		Terspicore[label="Terpiscore",fillcolor="#DBBFD8", style=filled]; 
-		Erato[label="Erato",fillcolor="#DBBFD8", style=filled]; 
-		Melpomene[label="Melpomene",fillcolor="#DBBFD8", style=filled];  
-		Thalia[label="Thalia",fillcolor="#DBBFD8", style=filled]; 
-		Urania[label="Urania",fillcolor="#DBBFD8", style=filled];  
-
-	}
-
 Muses->Calliope; 
 Muses->Clio; 
 Muses->Polyhymnia; 
@@ -280,6 +267,27 @@ enfantsPontosGaea->Thaumas;
 enfantsPontosGaea->Phorcys; 
 enfantsPontosGaea->Ceto; 
 enfantsPontosGaea->Eurybia; 
+
+subgraph cluster_7 {
+		//style=filled;
+		color="#DBBFD8";
+		//node [style=filled];
+                style="rounded"; 
+                penwidth="5";
+		Muses[label="Muses",fillcolor="#DBBFD8", style=filled,shape=rectangle]; 
+		Calliope [label="Calliope",fillcolor="#DBBFD8", style=filled]; 
+		Clio [label="Clio",fillcolor="#DBBFD8", style=filled]; 
+		Polyhymnia[label="Polyhymnia",fillcolor="#DBBFD8", style=filled]; 
+		Euterpe [label="Euterpe",fillcolor="#DBBFD8", style=filled]; 
+		Terspicore[label="Terpiscore",fillcolor="#DBBFD8", style=filled]; 
+		Erato[label="Erato",fillcolor="#DBBFD8", style=filled]; 
+		Melpomene[label="Melpomene",fillcolor="#DBBFD8", style=filled];  
+		Thalia[label="Thalia",fillcolor="#DBBFD8", style=filled]; 
+		Urania[label="Urania",fillcolor="#DBBFD8", style=filled];  
+
+	}
+
+
 
 Oceanids->Doris; 
 enfantsNereusDoris[label=""];
