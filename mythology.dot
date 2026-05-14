@@ -39,7 +39,7 @@ Titans-> Mnemosyne;
 Titans-> Phoebe; 
 
 subgraph cluster_1 {
-		style=filled;
+		//style=filled;
 		color="#FFC0CB";
 		node [style=filled];
                
@@ -53,7 +53,7 @@ subgraph cluster_1 {
 	}
 
 subgraph cluster_2 {
-		style=filled;
+		//style=filled;
 		color=lightblue;
 		node [style=filled];
                 Coeus; 
@@ -66,7 +66,7 @@ subgraph cluster_2 {
 	}
 
 subgraph cluster_3 {
-		style=filled;
+		//style=filled;
 		color="#CBC0FF";
                	Cyclopes-> Brontes; 
 		Cyclopes-> Steropes; 
@@ -76,7 +76,7 @@ subgraph cluster_3 {
 	}
 
 subgraph cluster_4 {
-		style=filled;
+		//style=filled;
 		color="#CBA0BB";
 Hecatoncheires [shape=rectangle];  
 		Hecatoncheires->Cottus; 
@@ -90,7 +90,7 @@ Oceanids[label= "Oceanids nymphs" shape=rectangle];
 RiversGod[label="River Gods" shape=rectangle];
 RiversGod->Acheloos; 
 subgraph cluster_20 {
-		style=filled;
+		//style=filled;
 		color="#CBA0BB";
 		RiversGod; 
 		Acheloos; 
@@ -160,7 +160,7 @@ Anemoi->Notus;
 Anemoi->Eurus; 
 
 subgraph cluster_12 {
-		style=filled;
+		//style=filled;
 		color="#FBF0FF";
 		node [style=filled];
 		Stars; 
@@ -187,11 +187,11 @@ subgraph cluster_12 {
 
 
 subgraph cluster_0 {
-		style=filled;
+		//style=filled;
 		color=lightgrey;
 		node [style=filled];
 		enfantsCronusRhea[label=""]; 
-enfantsCronusRhea->Zeus; 
+enfantsCronusRhea->Zeus;
 enfantsCronusRhea->Heslia; 
 enfantsCronusRhea->Demeter; 
 enfantsCronusRhea->Hades; 
@@ -199,6 +199,7 @@ enfantsCronusRhea->Poseidon;
 
 		label = "Olympian Gods";
 	}
+
 Rhea->enfantsCronusRhea; 
 Cronus->enfantsCronusRhea; 
 
@@ -219,7 +220,7 @@ Moirai->Clotho;
 Moirai->Lachesis; 
 Moirai->Atropos; 
 subgraph cluster_6 {
-		style=filled;
+		//style=filled;
 		color=lightgrey;
 		node [style=filled];
 		Moirai; 
@@ -228,7 +229,7 @@ subgraph cluster_6 {
 		Atropos; 
 	}
 subgraph cluster_5 {
-		style=filled;
+		//style=filled;
 		color=lightgrey;
 		node [style=filled];
 		Thallo; 
@@ -244,19 +245,20 @@ Muses[label="Muses" shape=rectangle];
 enfantsZeusMnemosyne->Muses; 
 
 subgraph cluster_7 {
-		style=filled;
-		color="#00FF0F";
-		node [style=filled];
-		Muses; 
-		Calliope; 
-		Clio; 
-		Polyhymnia; 
-		Euterpe; 
-		Terspicore; 
-		Erato; 
-		Melpomene; 
-		Thalia; 
-		Urania; 
+		//style=filled;
+		color="#DBBFD8";
+		//node [style=filled];
+                penwidth="5";
+		Muses[label="Muses",fillcolor="#DBBFD8", style=filled]; 
+		Calliope [label="Calliope",fillcolor="#DBBFD8", style=filled]; 
+		Clio [label="Clio",fillcolor="#DBBFD8", style=filled]; 
+		Polyhymnia[label="Polyhymnia",fillcolor="#DBBFD8", style=filled]; 
+		Euterpe [label="Euterpe",fillcolor="#DBBFD8", style=filled]; 
+		Terspicore[label="Terpiscore",fillcolor="#DBBFD8", style=filled]; 
+		Erato[label="Erato",fillcolor="#DBBFD8", style=filled]; 
+		Melpomene[label="Melpomene",fillcolor="#DBBFD8", style=filled];  
+		Thalia[label="Thalia",fillcolor="#DBBFD8", style=filled]; 
+		Urania[label="Urania",fillcolor="#DBBFD8", style=filled];  
 
 	}
 
@@ -291,7 +293,7 @@ Nereids->Amphitrite;
 Nereids->Galatea; 
 Pronoia; 
 subgraph cluster_9 {
-		style=filled;
+		//style=filled;
 		color="#FFCFCF";
 		node [style=filled];
 		Oceanids; 
@@ -301,7 +303,7 @@ subgraph cluster_9 {
 	}
 
 subgraph cluster_8 {
-		style=filled;
+		//style=filled;
 		color="#ABCFCF";
 		node [style=filled];
 		Nereids; 
@@ -323,7 +325,7 @@ Graeae->Deino;
 Graeae->Pemphredo; 
 Graeae->Enyo; 
 subgraph cluster_10 {
-		style=filled;
+		//style=filled;
 		color="#ABCFC0";
 		node [style=filled];
 		Graeae;  
@@ -335,7 +337,7 @@ Gorgons->Stheno;
 Gorgons->Euryale; 
 Gorgons->Medusa; 
 subgraph cluster_11 {
-		style=filled;
+		//style=filled;
 		color="#FBCFF0";
 		node [style=filled];
 		Gorgons;  
@@ -370,7 +372,7 @@ enfantsBoreasOrithyia->Cleopatra;
 Jason; 
 subgraph cluster_14 {
 		label="Argonauts"; 
-		style=filled;
+		//style=filled;
 		color="#FBEEF0";
 		
 		Zethes; 
@@ -392,7 +394,7 @@ Pleiades->Sterope;
 Pleiades->Merope; 
 subgraph cluster_15 {
 		
-		style=filled;
+		//style=filled;
 		color="#FBEEF0";
 		Pleiades; 
 		Maia; 
@@ -515,7 +517,7 @@ Poseidon->enfantsPoseidonAmphitrite;
 enfantsPoseidonAmphitrite->Triton; 
 enfantsPoseidonAmphitrite->Benthésicycmé; 
 enfantsPoseidonAmphitrite->Rhodé; 
-enfantsPoseidonAmphitriteCymopolée; 
+enfantsPoseidonAmphitrite->Cymopolée; 
 
 enfantsPoseidonDemeter[label="Viol"];
 Demeter->enfantsPoseidonDemeter; 
