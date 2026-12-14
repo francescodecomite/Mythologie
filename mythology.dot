@@ -22,7 +22,19 @@ enfantsGaea->Uranus;
 enfantsGaea->Pontos; 
 enfantsGaea->Mountains; 
 enfantsUranusGaea[label=""];
-Titans [label= "Titans" shape=rectangle]; 
+Titans [label= "Titans", shape=rectangle,fillcolor="lightblue", style="filled"]; 
+Coeus [label= "Coeus",fillcolor= "lightblue" , style="filled"];
+Crius [label= "Crius",fillcolor= "lightblue" , style="filled"]; 
+Hyperion [label= "Hyperion",fillcolor= "lightblue" , style="filled"]; 
+Iapetus [label= "Iapetus",fillcolor= "lightblue" , style="filled"]; 
+Cronus [label= "Cronus",fillcolor= "lightblue" , style="filled"];
+Oceanus [label= "Oceanus",fillcolor= "lightblue" , style="filled"]; 
+Tethys[label= "Thetys",fillcolor= "#90D500" , style="filled"];  
+Theia[label= "Theia",fillcolor= "#90D500" , style="filled"]; 
+Rhea[label= "Rhea",fillcolor= "#90D500" , style="filled"]; 
+Themis[label= "Themis",fillcolor= "#90D500" , style="filled"]; 
+Mnemosyne[label= "Mnemosyne",fillcolor= "#90D500" , style="filled"]; 
+Phoebe[label= "Phoebe",fillcolor= "#90D500" , style="filled"]; 
 
 
 Titans-> Coeus; 
@@ -38,54 +50,25 @@ Titans->Themis;
 Titans-> Mnemosyne; 
 Titans-> Phoebe; 
 
-subgraph cluster_1 {
-		//style=filled;
-		color="#FFC0CB";
-		node [style=filled];
-               
-		Tethys;  
-		Theia; 
-		Rhea; 
-		Themis; 
-		Mnemosyne; 
-		Phoebe; 
-		label = "Female Titans";
-	}
 
-subgraph cluster_2 {
-		//style=filled;
-		color=lightblue;
-		node [style=filled];
-                Coeus; 
-		Crius; 
-		Hyperion; 
-		Iapetus; 
-		Cronus;
-		Oceanus; 
-		label = "Male Titans";
-	}
+Brontes[label= "Brontes",fillcolor= "orange" , style="filled"];
+Steropes[label= "Steropes",fillcolor= "orange" , style="filled"];
+Arges[label= "Arges",fillcolor= "orange" , style="filled"];
 
-subgraph cluster_3 {
-		//style=filled;
-		color="#CBC0FF";
-               	Cyclopes-> Brontes; 
-		Cyclopes-> Steropes; 
-		Cyclopes-> Arges; 
-		node [style=filled];
-                
-	}
+Cyclopes-> Brontes; 
+Cyclopes-> Steropes; 
+Cyclopes-> Arges; 
 
-subgraph cluster_4 {
-		//style=filled;
-		color="#CBA0BB";
-Hecatoncheires [shape=rectangle];  
-		Hecatoncheires->Cottus; 
-		Hecatoncheires->Aegaeon; 
-		Hecatoncheires->Gyges; 
+Hecatoncheires[label= "Hecatoncheires", shape=rectangle, fillcolor="#00FFAA",  style="filled"]; 
+Cottus[label= "Cottus",fillcolor= "#00FFAA" , style="filled"];
+Aegaeon[label= "Aegaeon",fillcolor= "#00FFAA" , style="filled"];
+Gyges[label= "Gyges",fillcolor= "#00FFAA" , style="filled"];
+
+Hecatoncheires->Cottus; 
+Hecatoncheires->Aegaeon; 
+Hecatoncheires->Gyges; 
                	
-		node [style=filled];
-                
-	}
+		
 Oceanids[label= "Oceanids nymphs" shape=rectangle]; 
 RiversGod[label="River Gods" shape=rectangle];
 RiversGod->Acheloos; 
@@ -115,7 +98,7 @@ enfantsCoeusPhoebe -> Asteria;
 enfantsCriusEurybia ->Astraeus; 
 enfantsCriusEurybia->Pallas; 
 enfantsCriusEurybia->Perses; 
-Cyclopes [shape=rectangle]; 
+Cyclopes [label= "Cyclopes" ,shape=rectangle, fillcolor="orange" , style="filled"]; 
 
 Uranus->enfantsUranusGaea; 
 Gaea->enfantsUranusGaea; 
@@ -184,21 +167,26 @@ subgraph cluster_12 {
 		}
 	}
 
+enfantsCronusRhea[label="Olympian Gods", shape=rectangle,fillcolor="#AAAF0F", style=filled]; 
+Zeus[label="Zeus", fillcolor="#AAAF0F", style=filled]; 
+Heslia[label="Heslia", fillcolor="#AAAF0F", style=filled]; 
+Demeter[label="Demeter", fillcolor="#AAAF0F", style=filled]; 
+Hades[label="Demeter", fillcolor="#AAAF0F", style=filled]; 
+Poseidon[label="Poseidon", fillcolor="#AAAF0F", style=filled]; 
 
-
-subgraph cluster_0 {
-		//style=filled;
-		color=lightgrey;
-		node [style=filled];
-		enfantsCronusRhea[label=""]; 
+//subgraph cluster_0 {
+//		//style=filled;
+//		color=lightgrey;
+//		node [style=filled];
+//		enfantsCronusRhea[label=""]; 
 enfantsCronusRhea->Zeus;
 enfantsCronusRhea->Heslia; 
 enfantsCronusRhea->Demeter; 
 enfantsCronusRhea->Hades; 
 enfantsCronusRhea->Poseidon; 
 
-		label = "Olympian Gods";
-	}
+//		label = "Olympian Gods";
+//	}
 
 Rhea->enfantsCronusRhea; 
 Cronus->enfantsCronusRhea; 
@@ -206,49 +194,58 @@ Cronus->enfantsCronusRhea;
 
 
 
-
-subgraph cluster_6 {
-		//style=filled;
-		color="#A0A0FF";
-                style="rounded"; 
-                penwidth="5";
-		node [style=filled];
-		Moirai[label="Moirai",fillcolor="#FA0FD8", style=filled]; 
-		Clotho[label="Clotho",fillcolor="#FA0FD8", style=filled]; 
-		Lachesis[label="Lachesis",fillcolor="#FA0FD8", style=filled]; 
-		Atropos[label="Atropos",fillcolor="#FA0FD8", style=filled]; 
-	}
-
 enfantsZeusThemis[label=""]; 
 Zeus->enfantsZeusThemis;
 Themis->enfantsZeusThemis; 
-Horae[label="Horae" shape=rectangle]; 
-Moirai[label="Moirai" shape=rectangle]; 
+Horae[label="Horae" shape=rectangle,fillcolor="#FA0F0F", style=filled]; 
+Thallo[label="Thallo",fillcolor="#FA0F0F", style=filled]; 
+Auxo[label="Auxo",fillcolor="#FA0F0F", style=filled]; 
+Carpo[label="Carpo",fillcolor="#FA0F0F", style=filled]; 
+
+
+Moirai[label="Moirai" shape=rectangle,fillcolor="#FA0FD8", style=filled]; 
+Clotho[label="Clotho",fillcolor="#FA0FD8", style=filled]; 
+Lachesis[label="Lachesis",fillcolor="#FA0FD8", style=filled]; 
+Atropos[label="Atropos",fillcolor="#FA0FD8", style=filled]; 
+
 enfantsZeusThemis->Horae; 
 enfantsZeusThemis->Moirai; 
+
 Horae->Thallo; 
 Horae->Auxo; 
 Horae->Carpo; 
 Moirai->Clotho; 
 Moirai->Lachesis; 
 Moirai->Atropos; 
-subgraph cluster_5 {
+
+//subgraph cluster_5 {
 		//style=filled;
-		color=lightgrey;
-		node [style=filled];
-                style="rounded"; 
-                penwidth="5";
-		Thallo[label="Thallo",fillcolor="#00BFD8", style=filled]; 
-		Auxo[label="Auxo",fillcolor="#00BFD8", style=filled]; 
-		Carpo[label="Carpo",fillcolor="#00BFD8", style=filled]; 
-		Horae[label="Horae",fillcolor="#00BFD8", style=filled]; 
-	}
+//		color=lightgrey;
+//		node [style=filled];
+ //               style="rounded"; 
+   //             penwidth="5";
+//		Thallo[label="Thallo",fillcolor="#00BFD8", style=filled]; 
+//		Auxo[label="Auxo",fillcolor="#00BFD8", style=filled]; 
+//		Carpo[label="Carpo",fillcolor="#00BFD8", style=filled]; 
+//		Horae[label="Horae",fillcolor="#00BFD8", style=filled]; 
+//	}
 
 enfantsZeusMnemosyne[label=""];
 Zeus->enfantsZeusMnemosyne;
 Mnemosyne->enfantsZeusMnemosyne; 
-//Muses[label="Muses" shape=rectangle]; 
+Muses[label="Muses",fillcolor="#DBBFD8", style=filled,shape=rectangle];
 enfantsZeusMnemosyne->Muses; 
+
+Calliope [label="Calliope",fillcolor="#DBBFD8", style=filled]; 
+Clio [label="Clio",fillcolor="#DBBFD8", style=filled]; 
+Polyhymnia[label="Polyhymnia",fillcolor="#DBBFD8", style=filled]; 
+Euterpe [label="Euterpe",fillcolor="#DBBFD8", style=filled]; 
+Terspicore[label="Terpiscore",fillcolor="#DBBFD8", style=filled]; 
+Erato[label="Erato",fillcolor="#DBBFD8", style=filled]; 
+Melpomene[label="Melpomene",fillcolor="#DBBFD8", style=filled];  
+Thalia[label="Thalia",fillcolor="#DBBFD8", style=filled]; 
+Urania[label="Urania",fillcolor="#DBBFD8", style=filled];  
+
 Muses->Calliope; 
 Muses->Clio; 
 Muses->Polyhymnia; 
@@ -259,6 +256,8 @@ Muses->Melpomene;
 Muses->Thalia; 
 Muses->Urania; 
 
+
+
 enfantsPontosGaea[label=""];
 Pontos->enfantsPontosGaea;
 Gaea->enfantsPontosGaea; 
@@ -268,24 +267,7 @@ enfantsPontosGaea->Phorcys;
 enfantsPontosGaea->Ceto; 
 enfantsPontosGaea->Eurybia; 
 
-subgraph cluster_7 {
-		//style=filled;
-		color="#DBBFD8";
-		//node [style=filled];
-                style="rounded"; 
-                penwidth="5";
-		Muses[label="Muses",fillcolor="#DBBFD8", style=filled,shape=rectangle]; 
-		Calliope [label="Calliope",fillcolor="#DBBFD8", style=filled]; 
-		Clio [label="Clio",fillcolor="#DBBFD8", style=filled]; 
-		Polyhymnia[label="Polyhymnia",fillcolor="#DBBFD8", style=filled]; 
-		Euterpe [label="Euterpe",fillcolor="#DBBFD8", style=filled]; 
-		Terspicore[label="Terpiscore",fillcolor="#DBBFD8", style=filled]; 
-		Erato[label="Erato",fillcolor="#DBBFD8", style=filled]; 
-		Melpomene[label="Melpomene",fillcolor="#DBBFD8", style=filled];  
-		Thalia[label="Thalia",fillcolor="#DBBFD8", style=filled]; 
-		Urania[label="Urania",fillcolor="#DBBFD8", style=filled];  
 
-	}
 
 
 
@@ -295,7 +277,10 @@ Nereus->enfantsNereusDoris;
 Doris->enfantsNereusDoris; 
 enfantsNereusDoris->Nerites; 
 enfantsNereusDoris->Nereids; 
-Nereids[label= "Nereids" shape=rectangle]; 
+Nereids[label= "Nereids", shape=rectangle ,fillcolor="#ABCFCF",style="filled"]; 
+Thetis[label= "Thetis" , fillcolor="#ABCFCF",style="filled"]; 
+Amphitrite[label= "Thetis" , fillcolor="#ABCFCF",style="filled"]; 
+Galatea[label= "Galatea" , fillcolor="#ABCFCF",style="filled"]; 
 Nereids->Thetis; 
 Nereids->Amphitrite; 
 Nereids->Galatea; 
@@ -310,15 +295,15 @@ subgraph cluster_9 {
 		Pronoia; 
 	}
 
-subgraph cluster_8 {
-		//style=filled;
-		color="#ABCFCF";
-		node [style=filled];
-		Nereids; 
-		Thetis; 
-		Amphitrite; 
-		Galatea; 
-	}
+//subgraph cluster_8 {
+//		//style=filled;
+//		color="#ABCFCF";
+//		node [style=filled];
+//		Nereids; 
+//		Thetis; 
+//		Amphitrite; 
+//		Galatea; 
+//	}
 
 enfantsCetoPhorcys[label=""];
 Graeae[shape=rectangle]; 
