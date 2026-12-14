@@ -11,4 +11,6 @@ neato -Tpdf mythology.dot -o mytho.pdf -Gstart=rand -Gepsilon=0.00001 -Gsplines=
 
 ou bien : 
 >neato -Tpdf mythology.dot -o mytho.pdf -Gstart=rand -Gepsilon=0.00001 -Gsplines=true -Gsep=0.3 -Goverlap="prism75000" -Goverlap_scaling=8 -Gdamping=-0.5
+>
+>
 >où les groupes sont plus séparés. 
