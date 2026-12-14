@@ -69,17 +69,14 @@ Hecatoncheires->Aegaeon;
 Hecatoncheires->Gyges; 
                	
 		
-Oceanids[label= "Oceanids nymphs" shape=rectangle]; 
-RiversGod[label="River Gods" shape=rectangle];
-RiversGod->Acheloos; 
-subgraph cluster_20 {
-		//style=filled;
-		color="#CBA0BB";
-		RiversGod; 
-		Acheloos; 
-		node [style=filled];
-                
-	}
+Oceanids[label= "Oceanids nymphs" shape=rectangle,fillcolor="cadetblue1",style="filled"]; 
+Doris[label= "Doris" ,fillcolor="cadetblue1",style="filled"]; 
+Pronoia[label= "Pronoia" ,fillcolor="cadetblue1",style="filled"]; 
+Clymene[label= "Clymene" ,fillcolor="cadetblue1",style="filled"]; 
+
+RiversGods[label="River Gods" shape=rectangle fillcolor="#CBA0BB" style="filled"];
+Acheloos[label="Acheloos"  fillcolor="#CBA0BB" style="filled"];
+RiversGods->Acheloos; 
 
 enfantsOceanusTethys [label="" ]; 
 enfantsCoeusPhoebe [label="" ]; 
@@ -87,7 +84,7 @@ enfantsCriusEurybia  [label=""];
 enfantsHyperionTheia  [label=""]; 
 Oceanus->enfantsOceanusTethys; 
 Tethys-> enfantsOceanusTethys; 
-enfantsOceanusTethys-> RiversGod; 
+enfantsOceanusTethys-> RiversGods; 
 enfantsOceanusTethys->Oceanids; 
 Coeus->enfantsCoeusPhoebe ;
 Phoebe -> enfantsCoeusPhoebe ; 
@@ -174,19 +171,11 @@ Demeter[label="Demeter", fillcolor="#AAAF0F", style=filled];
 Hades[label="Demeter", fillcolor="#AAAF0F", style=filled]; 
 Poseidon[label="Poseidon", fillcolor="#AAAF0F", style=filled]; 
 
-//subgraph cluster_0 {
-//		//style=filled;
-//		color=lightgrey;
-//		node [style=filled];
-//		enfantsCronusRhea[label=""]; 
 enfantsCronusRhea->Zeus;
 enfantsCronusRhea->Heslia; 
 enfantsCronusRhea->Demeter; 
 enfantsCronusRhea->Hades; 
 enfantsCronusRhea->Poseidon; 
-
-//		label = "Olympian Gods";
-//	}
 
 Rhea->enfantsCronusRhea; 
 Cronus->enfantsCronusRhea; 
@@ -217,18 +206,6 @@ Horae->Carpo;
 Moirai->Clotho; 
 Moirai->Lachesis; 
 Moirai->Atropos; 
-
-//subgraph cluster_5 {
-		//style=filled;
-//		color=lightgrey;
-//		node [style=filled];
- //               style="rounded"; 
-   //             penwidth="5";
-//		Thallo[label="Thallo",fillcolor="#00BFD8", style=filled]; 
-//		Auxo[label="Auxo",fillcolor="#00BFD8", style=filled]; 
-//		Carpo[label="Carpo",fillcolor="#00BFD8", style=filled]; 
-//		Horae[label="Horae",fillcolor="#00BFD8", style=filled]; 
-//	}
 
 enfantsZeusMnemosyne[label=""];
 Zeus->enfantsZeusMnemosyne;
@@ -284,30 +261,20 @@ Galatea[label= "Galatea" , fillcolor="#ABCFCF",style="filled"];
 Nereids->Thetis; 
 Nereids->Amphitrite; 
 Nereids->Galatea; 
-Pronoia; 
-subgraph cluster_9 {
-		//style=filled;
-		color="#FFCFCF";
-		node [style=filled];
-		Oceanids; 
-		Doris; 
-                Clymene; 
-		Pronoia; 
-	}
 
-//subgraph cluster_8 {
-//		//style=filled;
-//		color="#ABCFCF";
-//		node [style=filled];
-//		Nereids; 
-//		Thetis; 
-//		Amphitrite; 
-//		Galatea; 
-//	}
+
 
 enfantsCetoPhorcys[label=""];
-Graeae[shape=rectangle]; 
-Gorgons[shape=rectangle]; 
+Graeae[label ="Grey Sisters", shape=rectangle, fillcolor="#3B0FC0",style="filled",fontcolor="white"]; 
+Deino[label="Deino",fillcolor="#3B0FC0",style="filled",fontcolor="white"]; 
+Pemphredo[label="Pemphredo",fillcolor="#3B0FC0",style="filled",fontcolor="white"]; 
+Enyo[label="Enyo",fillcolor="#3B0FC0",style="filled",fontcolor="white"]; 
+
+Gorgons[label="Gorgons",shape=rectangle,fillcolor="#0B0FC0",style="filled",fontcolor="white"]; 
+Stheno[label="Stheno",fillcolor="#0B0FC0",style="filled",fontcolor="white"]; 
+Euryale[label="Euryale",fillcolor="#0B0FC0",style="filled",fontcolor="white"]; 
+Medusa[label="Medusa",fillcolor="#0B0FC0",style="filled",fontcolor="white"]; 
+
 Ceto->enfantsCetoPhorcys; 
 Phorcys->enfantsCetoPhorcys; 
 enfantsCetoPhorcys->Graeae; 
@@ -317,27 +284,10 @@ enfantsCetoPhorcys->Ladon;
 Graeae->Deino; 
 Graeae->Pemphredo; 
 Graeae->Enyo; 
-subgraph cluster_10 {
-		//style=filled;
-		color="#ABCFC0";
-		node [style=filled];
-		Graeae;  
-		Deino; 
-		Pemphredo; 
-		Enyo; 
-	}
+
 Gorgons->Stheno; 
 Gorgons->Euryale; 
 Gorgons->Medusa; 
-subgraph cluster_11 {
-		//style=filled;
-		color="#FBCFF0";
-		node [style=filled];
-		Gorgons;  
-		Stheno; 
-		Euryale; 
-		Medusa; 
-	}
 
 enfantsGaeaTartarus[label=""];
 Gaea->enfantsGaeaTartarus; 
@@ -362,20 +312,28 @@ enfantsBoreasOrithyia->Zethes;
 enfantsBoreasOrithyia->Calais; 
 enfantsBoreasOrithyia->Chione; 
 enfantsBoreasOrithyia->Cleopatra; 
-Jason; 
-subgraph cluster_14 {
-		label="Argonauts"; 
-		//style=filled;
-		color="#FBEEF0";
-		
-		Zethes; 
-		Calais; 
-		Jason; 
-}
+
+Argonauts[label="Argonauts",shape=rectangle,fillcolor="#FBEEF0",style="filled"]; 
+Jason[label="Jason" ,fillcolor="#FBEEF0",style="filled"]; 
+Calais[label="Calais" ,fillcolor="#FBEEF0",style="filled"]; 
+Zethes[label="Zethes" ,fillcolor="#FBEEF0",style="filled"]; 
+Argonauts->Jason; 
+Argonauts->Calais;
+Argonauts->Zethes;  
+
 enfantsAtlasPleione[label=""]; 
 Atlas->enfantsAtlasPleione; 
 Pleione->enfantsAtlasPleione; 
-Pleiades[shape=rectangle]; 
+Pleiades[label="Pleiades",shape=rectangle,fillcolor="yellow",style="filled"]; 
+Maia[label="Maia",shape=rectangle,fillcolor="yellow",style="filled"]; 
+Electra[label="Electra",shape=rectangle,fillcolor="yellow",style="filled"]; 
+Taygete[label="Taygete",shape=rectangle,fillcolor="yellow",style="filled"]; 
+Alcyone[label="Alcyone",shape=rectangle,fillcolor="yellow",style="filled"];  
+Celaeno[label="Celaeno",shape=rectangle,fillcolor="yellow",style="filled"];  
+Sterope[label="Sterope",shape=rectangle,fillcolor="yellow",style="filled"];  
+Merope[label="Merope",shape=rectangle,fillcolor="yellow",style="filled"]; 
+
+ 
 enfantsAtlasPleione->Pleiades; 
 enfantsAtlasPleione->Calypso; 
 Pleiades->Maia; 
@@ -385,19 +343,7 @@ Pleiades->Alcyone;
 Pleiades->Celaeno; 
 Pleiades->Sterope; 
 Pleiades->Merope; 
-subgraph cluster_15 {
-		
-		//style=filled;
-		color="#FBEEF0";
-		Pleiades; 
-		Maia; 
-		Electra; 
-		Taygete; 
-		Alcyone; 
-		Celaeno; 
-		Sterope; 
-		Merope; 
-}
+
 
 Oceanids->Pronoia; 
 enfantsPrometheusPronoia[label=""]; 
